@@ -27,6 +27,12 @@ totalmarks=np.sum(marks,axis=1)
 print("Total marks of each student:",totalmarks)
 
 #Average marks of each student
-
+print("Average marks of each student:")
 averagemarks=np.mean(marks,axis=1)
 print("Average marks of each student:", averagemarks)
+
+avgmarkssubject=np.mean(marks,axis=0)
+print("Average marks in each Subject:", avgmarkssubject)
+
+maxmarks=np.max(marks)
+print("Max marks in the class:",maxmarks)
