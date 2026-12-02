@@ -47,3 +47,7 @@ print(stdpassall)
 
 print("Individual marks greater than 80:")
 print(marks[marks>80])
+
+sort=np.argsort(totalmarks)[::-1]
+for i in sort:
+    print(f"Student {i+1}: {totalmarks[i]}")
