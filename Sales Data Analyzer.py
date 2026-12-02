@@ -35,7 +35,11 @@ for i in range(0,sales.shape[0],1):#rows shape[0] is 7
 
 
 
-print("\nEach product sales")
-sumperpro=np.sum(sales,axis=0)#sum of columns axis=0
-for i in range(0,sales.shape[1],1):#columns shape[1] is 4
-    print("sales of {}: {}".format(products[i],sumperpro[i]))
+#print("\nEach product sales")
+#sumperpro=np.sum(sales,axis=0)#sum of columns axis=0
+#for i in range(0,sales.shape[1],1):#columns shape[1] is 4
+ #   print("sales of {}: {}".format(products[i],sumperpro[i]))
+sumperpro=np.sum(sales,axis=0)
+for i in range(sales.shape[1]):
+    print(f"Sales of {products[i]}: {sumperpro[i]}")
+          
