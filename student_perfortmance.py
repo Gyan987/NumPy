@@ -51,3 +51,7 @@ print(marks[marks>80])
 sort=np.argsort(totalmarks)[::-1]
 for i in sort:
     print(f"Student {i+1}: {totalmarks[i]}")
+
+print("Grace marks 5 for each student:")
+gracedmarks=np.minimum(marks+5,100)
+print(gracedmarks)
