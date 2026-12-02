@@ -42,4 +42,8 @@ for i in range(0,sales.shape[0],1):#rows shape[0] is 7
 sumperpro=np.sum(sales,axis=0)
 for i in range(sales.shape[1]):
     print(f"Sales of {products[i]}: {sumperpro[i]}")
-          
+
+print("\nAverage sales per day:")
+avgperday=np.mean(sales,axis=1)
+for i in range(0,sales.shape[0],1):
+    print(f"Average sales on {days[i]}:{avgperday[i]}")
