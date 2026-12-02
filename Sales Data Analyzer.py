@@ -23,5 +23,19 @@ days = np.array([
     "Thursday", "Friday", "Saturday", "Sunday"
 ])
 
+
 print("Weekly Sales Data:")
 print(sales)
+
+
+print("Each day sales")  
+sumperday=np.sum(sales,axis=1) #sum of rows axis=1
+for i in range(0,sales.shape[0],1):#rows shape[0] is 7
+    print("sales on {}: {}".format(days[i],sumperday[i]))
+
+
+
+print("\nEach product sales")
+sumperpro=np.sum(sales,axis=0)#sum of columns axis=0
+for i in range(0,sales.shape[1],1):#columns shape[1] is 4
+    print("sales of {}: {}".format(products[i],sumperpro[i]))
