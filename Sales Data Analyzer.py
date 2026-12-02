@@ -43,7 +43,23 @@ sumperpro=np.sum(sales,axis=0)
 for i in range(sales.shape[1]):
     print(f"Sales of {products[i]}: {sumperpro[i]}")
 
-print("\nAverage sales per day:")
-avgperday=np.mean(sales,axis=1)
+print("\nAverage sales per Product:")
+avgperpro=np.mean(sales,axis=0)
+for i in range(0,sales.shape[1],1):
+    print(f"Average sales of {products[i]}:{avgperpro[i]}")
+
+print("\nHighest Selling Day:")
+hsday=np.argmax(sumperday)
+print(f"Higest selling Day is {days[hsday]}: {sumperday[hsday]}")
+
+print("\nHighest Selling Product of Week:")
+hspro=np.argmax(sumperpro)
+print(f"Higest selling Product is {products[hspro]}:{sumperpro[hspro]}")
+
+print("\nAll days when the total sales were greater than the average daily sales:")
+avgdaysal=np.mean(sumperday)
+print(f"Average Daily Sales:{avgdaysal}")
+
 for i in range(0,sales.shape[0],1):
-    print(f"Average sales on {days[i]}:{avgperday[i]}")
+    if sumperday[i]>avgdaysal:
+        print(f"Sales on {days[i]}:{sumperday[i]}")
