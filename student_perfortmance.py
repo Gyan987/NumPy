@@ -25,3 +25,8 @@ marks = np.array([
 
 totalmarks=np.sum(marks,axis=1)
 print("Total marks of each student:",totalmarks)
+
+#Average marks of each student
+
+averagemarks=np.mean(marks,axis=1)
+print("Average marks of each student:", averagemarks)
