@@ -36,3 +36,14 @@ print("Average marks in each Subject:", avgmarkssubject)
 
 maxmarks=np.max(marks)
 print("Max marks in the class:",maxmarks)
+
+
+topperstd=np.argmax(totalmarks)
+print("Topper is:",topperstd)
+
+print("Students who passed all subjects:")
+stdpassall=marks[(marks>=40).all(axis=1)]
+print(stdpassall)
+
+print("Individual marks greater than 80:")
+print(marks[marks>80])
